@@ -14,7 +14,7 @@ title: Some title
 The post goes here.
 ```
 
-It appears under "Writing" on the home page and in the RSS feed at `/feed.xml`.
+It appears in the Blogs tab (`/blog/`) and in the RSS feed at `/feed.xml`.
 Posts dated in the future stay hidden until the site is next built after that date.
 
 ## Edit the rest
@@ -23,6 +23,7 @@ Posts dated in the future stay hidden until the site is next built after that da
 |---|---|
 | Bio and contact links | `index.md` |
 | Project list | `_data/projects.yml` |
+| Name and tabs | `_includes/header.html` |
 | Design | `assets/style.css` |
 
 ## Preview locally

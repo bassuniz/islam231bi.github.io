@@ -34,6 +34,21 @@ a {
 a:hover { color: var(--accent); }
 a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
 
+/* Header: name on the left, tabs on the right. The current tab gets the underline. */
+.site {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.25rem 1.5rem;
+  margin-bottom: 2.5rem;
+}
+.name { margin: 0; font-size: 1.25rem; font-weight: 700; line-height: 1.6; letter-spacing: -0.01em; text-decoration: none; }
+.site nav { display: flex; gap: 1.5rem; }
+.site nav a { padding: 0.25rem 0; }
+.site nav a:not([aria-current]) { color: var(--muted); text-decoration: none; }
+.site nav a:not([aria-current]):hover { color: var(--accent); }
+
 /* Posts and projects share one list: label on the left, detail on the right. */
 .rows { margin: 0; padding: 0; list-style: none; }
 .rows li {
@@ -45,7 +60,6 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-
 .rows time, .date { color: var(--muted); font-variant-numeric: tabular-nums; }
 
 /* Post pages */
-body > header:has(> a) { margin-bottom: 3rem; }
 article h1 { margin-bottom: 0.25rem; }
 .date { margin-bottom: 2rem; }
 article h2 { font-size: 1.25rem; }
