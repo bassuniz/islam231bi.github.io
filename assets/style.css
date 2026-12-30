@@ -49,6 +49,21 @@ a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-
 .site nav a:not([aria-current]) { color: var(--muted); text-decoration: none; }
 .site nav a:not([aria-current]):hover { color: var(--accent); }
 
+.heading { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1rem; }
+.heading h1 { margin: 0; }
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.35rem 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  font-size: 0.9375rem;
+  text-decoration: none;
+}
+.button svg { color: var(--accent); }
+.button:hover { border-color: currentColor; }
+
 /* Posts and projects share one list: label on the left, detail on the right. */
 .rows { margin: 0; padding: 0; list-style: none; }
 .rows li {

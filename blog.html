@@ -4,7 +4,16 @@ title: Blogs
 permalink: /blog/
 ---
 <main>
-  <h1>Blogs</h1>
+  <div class="heading">
+    <h1>Blogs</h1>
+    <a class="button" href="{{ '/feed.xml' | relative_url }}" type="application/atom+xml" title="Follow this blog in a feed reader">
+      <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
+        <circle cx="3" cy="13" r="2" fill="currentColor"/>
+        <path d="M1 6.5A8.5 8.5 0 0 1 9.5 15M1 1.5A13.5 13.5 0 0 1 14.5 15" fill="none" stroke="currentColor" stroke-width="2.25"/>
+      </svg>
+      RSS
+    </a>
+  </div>
   {% if site.posts.size > 0 %}
   <ul class="rows">
     {% for post in site.posts %}
