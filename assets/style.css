@@ -1,0 +1,72 @@
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#ffffff, #131416);
+  --text: light-dark(#17181a, #e4e5e7);
+  --muted: light-dark(#62666d, #9a9ea6);
+  --line: light-dark(#e3e4e7, #2c2e33);
+  --accent: light-dark(#d9141e, #ff5c55);
+  --mono: ui-monospace, "SF Mono", "Cascadia Code", Menlo, Consolas, monospace;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: clamp(2.5rem, 10vh, 6rem) 1.25rem 4rem;
+  background: var(--bg);
+  color: var(--text);
+  font: 1.0625rem/1.6 system-ui, sans-serif;
+  overflow-wrap: break-word;
+}
+
+h1, h2, h3 { line-height: 1.25; text-wrap: balance; }
+h1 { margin: 0 0 1.25rem; font-size: 1.625rem; letter-spacing: -0.01em; }
+h2 { margin: 2.75rem 0 0.75rem; font-size: 1.0625rem; }
+h3 { margin: 2rem 0 0.5rem; font-size: 1.0625rem; font-weight: 500; }
+p, ul, ol, pre, blockquote, table, figure { margin: 0 0 1.1rem; }
+
+a {
+  color: inherit;
+  text-decoration: underline var(--accent) 2px;
+  text-underline-offset: 0.2em;
+}
+a:hover { color: var(--accent); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+
+/* Posts and projects share one list: label on the left, detail on the right. */
+.rows { margin: 0; padding: 0; list-style: none; }
+.rows li {
+  display: grid;
+  grid-template-columns: 12.5rem 1fr;
+  gap: 0 1.25rem;
+  padding: 0.45rem 0;
+}
+.rows time, .date { color: var(--muted); font-variant-numeric: tabular-nums; }
+
+/* Post pages */
+body > header:has(> a) { margin-bottom: 3rem; }
+article h1 { margin-bottom: 0.25rem; }
+.date { margin-bottom: 2rem; }
+article h2 { font-size: 1.25rem; }
+
+img, video { max-width: 100%; height: auto; }
+blockquote { padding-left: 1rem; border-left: 2px solid var(--line); color: var(--muted); }
+hr { margin: 2.5rem 0; border: 0; border-top: 1px solid var(--line); }
+table { display: block; overflow-x: auto; border-collapse: collapse; }
+th, td { padding: 0.4rem 1rem 0.4rem 0; border-bottom: 1px solid var(--line); text-align: left; }
+
+code { font: 0.9em var(--mono); }
+pre {
+  padding: 0.9rem 1rem;
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  line-height: 1.5;
+}
+.highlight :is(.c, .c1, .cm, .cs, .cd) { color: var(--muted); }
+.highlight :is(.k, .kd, .kn, .kr, .kt, .kc) { font-weight: 600; }
+
+@media (max-width: 34rem) {
+  .rows li { grid-template-columns: 1fr; padding: 0.55rem 0; }
+}

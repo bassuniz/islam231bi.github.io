@@ -1,0 +1,18 @@
+title: Islam Bassuni
+description: Software engineer working on high-performance computing.
+author: Islam Bassuni
+lang: en
+timezone: Africa/Cairo
+
+# No theme: the whole design is assets/style.css.
+theme: null
+
+permalink: /blog/:title/
+plugins:
+  - jekyll-feed
+
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+
+exclude: [README.md]

@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="{{ site.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.layout == "home" or page.title == nil %}{{ site.title }}{% else %}{{ page.title | escape }} – {{ site.title }}{% endif %}</title>
+  <meta name="description" content="{% if page.layout == "post" %}{{ page.description | default: page.excerpt | strip_html | normalize_whitespace | truncate: 160 | escape }}{% else %}{{ site.description | escape }}{% endif %}">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+  <link rel="icon" href="data:,">
+  {% feed_meta %}
+</head>
+<body>
+{{ content }}
+</body>
+</html>

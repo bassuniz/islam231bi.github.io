@@ -1,0 +1,14 @@
+---
+layout: default
+---
+<header>
+  <a href="{{ '/' | relative_url }}">{{ site.title }}</a>
+</header>
+
+<main>
+  <article>
+    <h1>{{ page.title | escape }}</h1>
+    <p class="date"><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%-d %B %Y" }}</time></p>
+    {{ content }}
+  </article>
+</main>

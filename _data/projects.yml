@@ -1,0 +1,23 @@
+- name: hf-model-download
+  url: https://github.com/bassuniz/hf-model-download
+  about: Agent skill that downloads large Hugging Face models over slow, flaky connections and verifies every byte.
+
+- name: explain-concept-html
+  url: https://github.com/bassuniz/explain-concept-html
+  about: Agent skill that turns part of a codebase into an interactive teaching page.
+
+- name: explain-diff-html
+  url: https://github.com/bassuniz/explain-diff-html
+  about: Agent skill that turns a diff, branch or pull request into an interactive teaching page.
+
+- name: Tsoding theme
+  url: https://github.com/bassuniz/Tsoding-color-theme-Nvim
+  about: Dark Neovim theme inspired by Tsoding’s Emacs colors.
+
+- name: TCP over UDP
+  url: https://github.com/bassuniz/TCP-Simulation-over-UDP
+  about: TCP-style reliability built on UDP sockets in Python, with HTTP on top.
+
+- name: Threaded matmul
+  url: https://github.com/bassuniz/Matrix-Multiplication-using-POSIX-threads
+  about: Matrix multiplication in C with POSIX threads.
